@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dog Rescue - Home</title>
+
+<style>
+/* Global */
+body { margin:0; font-family: 'Segoe UI', sans-serif; background:#fafafa; }
+
+/* Header */
+header{
+    position:fixed; top:0; left:0; right:0;
+    padding:15px 40px; 
+    background:rgba(0,0,0,0.45);
+    backdrop-filter:blur(10px);
+    display:flex; justify-content:space-between; 
+    align-items:center;
+    color:white; z-index:999;
+}
+header a{
+    color:white; margin-left:25px; text-decoration:none;
+    font-weight:600; transition:.3s;
+}
+header a:hover{ color:#ffddb8; }
+
+/* Hero */
+.hero{
+    height:100vh;
+    background:url('doggy.jpg') 
+    no-repeat center/cover;
+    display:flex; align-items:center; padding:0 50px;
+    color:white; text-shadow:0 3px 10px black;
+}
+.hero h1{ font-size:55px; max-width:600px; }
+.hero p{ font-size:20px; max-width:550px; margin:20px 0; }
+.btn{
+    background:#ff6b35; padding:14px 28px; color:white;
+    font-size:18px; border-radius:6px; text-decoration:none;
+    box-shadow:0 6px 20px rgba(0,0,0,0.4); transition:.3s;
+}
+.btn:hover{ background:#ff4e00; }
+
+/* How it works */
+.how{
+    padding:80px 40px; text-align:center; background:white;
+}
+.how h2{ font-size:40px; margin-bottom:40px; }
+.steps{
+    display:flex; justify-content:center; gap:40px; flex-wrap:wrap;
+}
+.step{
+    width:260px; background:#fff7ef; padding:25px; 
+    border-radius:12px; box-shadow:0 4px 12px #0002;
+    transition:.3s;
+}
+.step:hover{ transform:translateY(-6px); box-shadow:0 8px 20px #0004; }
+.step .icon{ font-size:45px; margin-bottom:10px; }
+
+/* Footer */
+footer{
+    text-align:center; background:#222; color:#bbb;
+    padding:20px; margin-top:50px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div style="font-size:22px; font-weight:bold;">🐾 Dog Rescue</div>
+    <nav>
+        <a href="report.php">Report Rescue</a>
+        <a href="volunteer-login.php">Volunteer Login</a>
+        <a href="login.php">NGO Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Be the Hope for an Injured Dog</h1>
+        <p>Spot an injured or distressed dog? Report it instantly. Our rescue volunteers will reach as soon as possible.</p>
+        <a class="btn" href="report.php">Report an Injured Dog</a>
+    </div>
+</section>
+
+<section class="how">
+    <h2>How It Works</h2>
+    <div class="steps">
+        <div class="step"><div class="icon">📸</div><h3>1. Take Picture</h3><p>Capture a clear image of the dog.</p></div>
+        <div class="step"><div class="icon">📍</div><h3>2. Share Location</h3><p>Upload & provide your current location.</p></div>
+        <div class="step"><div class="icon">🚑</div><h3>3. Rescue Arrives</h3><p>Team reaches and helps the animal.</p></div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Dog Rescue Organization. All Rights Reserved.
+</footer>
+
+</body>
+</html>
